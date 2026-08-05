@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zitiergebot & Schriftsatz-Prüfer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="logo-title">
+        <span class="shield-icon">🛡️</span>
+        <div>
+          <h1>Zitiergebot-Prüfer</h1>
+          <p class="subtitle">Art. 19 Abs. 1 S. 2 GG · Formelle Normenkontrolle</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <div class="input-section">
+        <label for="brief-text"><strong>Behörden- oder Gerichtsschreiben hier einfügen:</strong></label>
+        <textarea id="brief-text" placeholder="Fügen Sie hier den Text des Beschlusses, Bescheids oder Schriftsatzes ein..."></textarea>
+        <div class="button-group">
+          <button id="btn-analyze" class="btn-primary">⚡ Verfassungsmängel prüfen</button>
+          <button id="btn-paste" class="btn-secondary">📋 Zwischenablage einfügen</button>
+        </div>
+      </div>
+
+      <div id="results-card" class="results-card hidden">
+        <div class="status-header">
+          <span id="risk-badge" class="badge">Prüfung ausstehend</span>
+          <span id="score-text" class="score">Score: -</span>
+        </div>
+
+        <div id="findings-list" class="findings-list"></div>
+
+        <div class="action-box">
+          <button id="btn-copy-ruge" class="btn-ruge">📝 Formelle Zitiergebot-Rüge kopieren</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <a href="https://menschenrechtverteidiger.com" target="_blank" rel="noopener" class="backlink-btn">
+        🌐 Menschenrechtverteidiger.com besuchen
+      </a>
+      <p class="footer-note">Pro Bono Verfassungsinitiative · UN-Resolution 53/144</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
